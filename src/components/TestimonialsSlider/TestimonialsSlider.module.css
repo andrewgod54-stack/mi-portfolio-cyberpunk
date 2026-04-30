@@ -1,0 +1,70 @@
+.section {
+  margin-bottom: 3rem;
+}
+
+.header {
+  margin-bottom: 1.3rem;
+}
+
+.header span {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  color: #ff7d00;
+  margin-bottom: 0.75rem;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+}
+
+.slider {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+}
+
+.slider button {
+  width: 3rem;
+  height: 3rem;
+  border: 5px solid #111827;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: #e8f1ff;
+}
+
+.card {
+  padding: 2rem;
+  border: 5px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 2rem;
+  box-shadow: 0 24px 0 rgba(0, 0, 0, 0.16);
+}
+
+.card p {
+  margin: 0 0 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(232, 241, 255, 0.88);
+}
+
+.card strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.card span {
+  color: rgba(232, 241, 255, 0.68);
+}
+
+@media (max-width: 720px) {
+  .slider {
+    grid-template-columns: 1fr;
+  }
+
+  .slider button {
+    justify-self: center;
+  }
+}

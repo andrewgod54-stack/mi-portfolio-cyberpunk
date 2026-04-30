@@ -1,0 +1,16 @@
+.app {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #0e0f1f 0%, #05060d 45%, #06090f 100%);
+  color: #e8f1ff;
+}
+
+.light {
+  color: #0f172a;
+  background: radial-gradient(circle at top left, #f2f2ff 0%, #e1d9ff 45%, #fff8f9 100%);
+}
+
+.main {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
